@@ -50,7 +50,7 @@ A **rootless, hardened** container image for [Synapse](https://element-hq.github
 
 Base Image:
 <!-- sf:contents-base:start -->
-[![synapse v1.165.0](https://img.shields.io/badge/synapse-v1.165.0-0078D4?style=flat)](https://github.com/element-hq/synapse/pkgs/container/synapse)
+[![synapse v1.166.0](https://img.shields.io/badge/synapse-v1.166.0-0078D4?style=flat)](https://github.com/element-hq/synapse/pkgs/container/synapse)
 <!-- sf:contents-base:end -->
 
 Pinned components — see [`components.json`](components.json):
