@@ -7,7 +7,7 @@
 # Pinned by tag and digest: the digest is the immutable identity (a tag can be re-pushed, a
 # digest cannot), and the tag names the version so StageFreight can track element-hq's GA
 # releases and bump the base — tag and digest together — when a new one ships.
-FROM ghcr.io/element-hq/synapse:v1.165.0@sha256:673b4223c81a7634fd07d832b939a58f97081cfdaae7cdd2d1664cdcf7611b62
+FROM ghcr.io/element-hq/synapse:v1.166.0@sha256:2cdc84f1de4687af89e4b7b1fe7b5f93e0ee7913243b63f79b05319cb6a8f525
 
 ARG S3_PROVIDER_VERSION
 ARG HTTP_ANTISPAM_VERSION
